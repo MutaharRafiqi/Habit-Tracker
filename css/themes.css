@@ -1,0 +1,196 @@
+/* ==========================================
+   HABITFLOW - THEMES
+========================================== */
+
+/*
+   Default Theme
+   (Dark Mode)
+*/
+
+body {
+  --primary: #6c63ff;
+  --secondary: #8b5cf6;
+  --accent: #00c896;
+
+  --background: #0f172a;
+
+  --surface: rgba(255, 255, 255, 0.08);
+
+  --text: #e2e8f0;
+
+  --muted: #94a3b8;
+
+  --border: rgba(255, 255, 255, 0.12);
+}
+
+/* ==========================================
+   LIGHT THEME
+========================================== */
+
+body.light-theme {
+  --primary: #5b4eff;
+  --secondary: #7c3aed;
+  --accent: #00b894;
+
+  --background: #f5f7fb;
+
+  --surface: rgba(255, 255, 255, 0.75);
+
+  --text: #1e293b;
+
+  --muted: #64748b;
+
+  --border: rgba(0, 0, 0, 0.08);
+}
+
+/* ==========================================
+   EMERALD THEME
+========================================== */
+
+body.emerald-theme {
+  --primary: #10b981;
+  --secondary: #059669;
+  --accent: #34d399;
+
+  --background: #071a16;
+
+  --surface: rgba(255, 255, 255, 0.06);
+
+  --text: #ecfdf5;
+
+  --muted: #a7f3d0;
+
+  --border: rgba(255, 255, 255, 0.08);
+}
+
+/* ==========================================
+   OCEAN THEME
+========================================== */
+
+body.ocean-theme {
+  --primary: #2563eb;
+  --secondary: #1d4ed8;
+  --accent: #38bdf8;
+
+  --background: #061826;
+
+  --surface: rgba(255, 255, 255, 0.06);
+
+  --text: #e0f2fe;
+
+  --muted: #7dd3fc;
+
+  --border: rgba(255, 255, 255, 0.08);
+}
+
+/* ==========================================
+   SUNSET THEME
+========================================== */
+
+body.sunset-theme {
+  --primary: #f97316;
+  --secondary: #ea580c;
+  --accent: #fb923c;
+
+  --background: #22110b;
+
+  --surface: rgba(255, 255, 255, 0.06);
+
+  --text: #fff7ed;
+
+  --muted: #fdba74;
+
+  --border: rgba(255, 255, 255, 0.08);
+}
+
+/* ==========================================
+   ROYAL PURPLE THEME
+========================================== */
+
+body.royal-theme {
+  --primary: #7c3aed;
+  --secondary: #6d28d9;
+  --accent: #a855f7;
+
+  --background: #17092a;
+
+  --surface: rgba(255, 255, 255, 0.06);
+
+  --text: #f5f3ff;
+
+  --muted: #c4b5fd;
+
+  --border: rgba(255, 255, 255, 0.08);
+}
+
+/* ==========================================
+   THEME TRANSITIONS
+========================================== */
+
+body,
+.navbar,
+.hero,
+.glass-card,
+.feature-card,
+button,
+footer {
+  transition:
+    background-color 0.4s ease,
+    color 0.4s ease,
+    border-color 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+/* ==========================================
+   GLASS IMPROVEMENTS
+========================================== */
+
+.glass-card,
+.feature-card {
+  backdrop-filter: blur(18px);
+
+  -webkit-backdrop-filter: blur(18px);
+}
+
+/* ==========================================
+   SELECTION COLOR
+========================================== */
+
+::selection {
+  background: var(--primary);
+
+  color: white;
+}
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--secondary);
+}
+
+/* ==========================================
+   FOCUS STATES
+========================================== */
+
+button:focus,
+a:focus {
+  outline: 2px solid var(--primary);
+
+  outline-offset: 4px;
+}

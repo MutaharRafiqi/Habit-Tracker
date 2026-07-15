@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>HabitFlow</title>
 
-    <!-- Styles -->
+    <!-- CSS -->
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/animations.css" />
     <link rel="stylesheet" href="css/themes.css" />
@@ -18,7 +18,7 @@
       rel="stylesheet"
     />
 
-    <!-- Font Awesome Icons -->
+    <!-- Font Awesome -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
@@ -33,17 +33,19 @@
       <div class="circle circle3"></div>
     </div>
 
-    <!-- Navigation -->
+    <!-- Navbar -->
     <header>
       <nav class="navbar">
         <div class="logo">🌱 HabitFlow</div>
 
         <ul class="nav-links">
-          <li><a href="#">Dashboard</a></li>
-          <li><a href="#">Calendar</a></li>
-          <li><a href="#">Habits</a></li>
-          <li><a href="#">Statistics</a></li>
-          <li><a href="#">Achievements</a></li>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="calendar.html">Calendar</a></li>
+          <li><a href="habits.html">Habits</a></li>
+          <li><a href="stats.html">Statistics</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="settings.html">Settings</a></li>
         </ul>
 
         <button class="theme-btn">
@@ -53,22 +55,20 @@
     </header>
 
     <!-- Hero Section -->
-
     <section class="hero">
       <div class="hero-text">
         <h1>
-          Build Better Habits.
-          <br />
+          Build Better Habits.<br />
           Become Your Best Self.
         </h1>
 
         <p>
-          Track habits, build streaks, level up with XP, unlock achievements,
-          and discover detailed insights about your life.
+          HabitFlow helps you build better habits through streaks, achievements,
+          XP, statistics, yearly insights, and a beautiful dashboard.
         </p>
 
         <div class="hero-buttons">
-          <button class="primary-btn">Get Started</button>
+          <a href="dashboard.html" class="primary-btn"> Get Started </a>
 
           <button class="secondary-btn">Learn More</button>
         </div>
@@ -116,44 +116,37 @@
         <div class="feature-card">
           <i class="fa-solid fa-calendar-days"></i>
           <h3>Interactive Calendar</h3>
-          <p>
-            Track every habit with an interactive calendar and never lose your
-            streak.
-          </p>
+          <p>Track every habit with a beautiful monthly calendar.</p>
         </div>
 
         <div class="feature-card">
           <i class="fa-solid fa-chart-line"></i>
           <h3>Powerful Statistics</h3>
-          <p>
-            Dive deep into charts, graphs, heatmaps and productivity analytics.
-          </p>
+          <p>Analyze graphs, heatmaps and productivity trends.</p>
         </div>
 
         <div class="feature-card">
           <i class="fa-solid fa-trophy"></i>
           <h3>Achievements</h3>
-          <p>Unlock badges, earn XP, complete quests and level up.</p>
+          <p>Unlock badges, complete quests and earn rewards.</p>
         </div>
 
         <div class="feature-card">
           <i class="fa-solid fa-fire"></i>
           <h3>Habit Streaks</h3>
-          <p>Keep your streak alive and stay motivated every single day.</p>
+          <p>Stay motivated by keeping your streak alive.</p>
         </div>
 
         <div class="feature-card">
           <i class="fa-solid fa-chart-pie"></i>
           <h3>HabitFlow Wrapped</h3>
-          <p>
-            Discover your yearly progress with beautiful summaries and insights.
-          </p>
+          <p>See your yearly recap inspired by Spotify Wrapped.</p>
         </div>
 
         <div class="feature-card">
           <i class="fa-solid fa-mobile-screen-button"></i>
           <h3>Responsive Design</h3>
-          <p>Works beautifully on desktop, tablet and mobile devices.</p>
+          <p>Works beautifully on desktop, tablet and mobile.</p>
         </div>
       </div>
     </section>
@@ -165,7 +158,6 @@
     </footer>
 
     <!-- JavaScript -->
-
     <script src="js/storage.js"></script>
     <script src="js/habits.js"></script>
     <script src="js/calendar.js"></script>
@@ -174,222 +166,4 @@
     <script src="js/ui.js"></script>
     <script src="js/app.js"></script>
   </body>
-</html>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HabitFlow</title>
-
-    <!-- Styles -->
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/animations.css">
-    <link rel="stylesheet" href="css/themes.css">
-
-    <!-- Google Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-</head>
-
-<body>
-
-    <!-- Animated Background -->
-    <div class="background">
-        <div class="circle circle1"></div>
-        <div class="circle circle2"></div>
-        <div class="circle circle3"></div>
-    </div>
-
-    <!-- Navigation -->
-    <header>
-
-        <nav class="navbar">
-
-            <div class="logo">
-                🌱 HabitFlow
-            </div>
-
-            <ul class="nav-links">
-                <li><a href="#">Dashboard</a></li>
-                <li><a href="#">Calendar</a></li>
-                <li><a href="#">Habits</a></li>
-                <li><a href="#">Statistics</a></li>
-                <li><a href="#">Achievements</a></li>
-            </ul>
-
-            <button class="theme-btn">
-                <i class="fa-solid fa-moon"></i>
-            </button>
-
-        </nav>
-
-    </header>
-
-    <!-- Hero Section -->
-
-    <section class="hero">
-
-        <div class="hero-text">
-
-            <h1>
-                Build Better Habits.
-                <br>
-                Become Your Best Self.
-            </h1>
-
-            <p>
-                Track habits, build streaks, level up with XP,
-                unlock achievements, and discover detailed
-                insights about your life.
-            </p>
-
-            <div class="hero-buttons">
-
-                <button class="primary-btn">
-                    Get Started
-                </button>
-
-                <button class="secondary-btn">
-                    Learn More
-                </button>
-
-            </div>
-
-        </div>
-
-        <div class="hero-card">
-
-            <div class="glass-card">
-
-                <h2>Today's Progress</h2>
-
-                <h3>82%</h3>
-
-                <div class="progress-bar">
-
-                    <div class="progress-fill"></div>
-
-                </div>
-
-                <div class="mini-stats">
-
-                    <div class="stat">
-                        <span>🔥</span>
-                        <h4>14</h4>
-                        <p>Day Streak</p>
-                    </div>
-
-                    <div class="stat">
-                        <span>⭐</span>
-                        <h4>720</h4>
-                        <p>XP</p>
-                    </div>
-
-                    <div class="stat">
-                        <span>🏆</span>
-                        <h4>7</h4>
-                        <p>Level</p>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- Features -->
-
-    <section class="features">
-
-        <h2>Everything You Need</h2>
-
-        <div class="feature-grid">
-
-            <div class="feature-card">
-                <i class="fa-solid fa-calendar-days"></i>
-                <h3>Interactive Calendar</h3>
-                <p>
-                    Track every habit with an interactive calendar
-                    and never lose your streak.
-                </p>
-            </div>
-
-            <div class="feature-card">
-                <i class="fa-solid fa-chart-line"></i>
-                <h3>Powerful Statistics</h3>
-                <p>
-                    Dive deep into charts, graphs,
-                    heatmaps and productivity analytics.
-                </p>
-            </div>
-
-            <div class="feature-card">
-                <i class="fa-solid fa-trophy"></i>
-                <h3>Achievements</h3>
-                <p>
-                    Unlock badges, earn XP,
-                    complete quests and level up.
-                </p>
-            </div>
-
-            <div class="feature-card">
-                <i class="fa-solid fa-fire"></i>
-                <h3>Habit Streaks</h3>
-                <p>
-                    Keep your streak alive and stay motivated
-                    every single day.
-                </p>
-            </div>
-
-            <div class="feature-card">
-                <i class="fa-solid fa-chart-pie"></i>
-                <h3>HabitFlow Wrapped</h3>
-                <p>
-                    Discover your yearly progress
-                    with beautiful summaries and insights.
-                </p>
-            </div>
-
-            <div class="feature-card">
-                <i class="fa-solid fa-mobile-screen-button"></i>
-                <h3>Responsive Design</h3>
-                <p>
-                    Works beautifully on desktop,
-                    tablet and mobile devices.
-                </p>
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- Footer -->
-
-    <footer>
-
-        <p>
-            © 2026 HabitFlow • Built with HTML, CSS & JavaScript
-        </p>
-
-    </footer>
-
-    <!-- JavaScript -->
-
-    <script src="js/storage.js"></script>
-    <script src="js/habits.js"></script>
-    <script src="js/calendar.js"></script>
-    <script src="js/stats.js"></script>
-    <script src="js/achievements.js"></script>
-    <script src="js/ui.js"></script>
-    <script src="js/app.js"></script>
-
-</body>
 </html>

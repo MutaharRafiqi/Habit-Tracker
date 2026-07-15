@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HabitFlow Dashboard</title>
+
+    <link rel="stylesheet" href="../css/dashboard.css" />
+    <link rel="stylesheet" href="../css/animations.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="app">
+      <!-- Sidebar -->
+
+      <aside class="sidebar">
+        <div class="logo">🌱 HabitFlow</div>
+
+        <nav>
+          <a class="active" href="dashboard.html">
+            <i class="fa-solid fa-house"></i>
+            Dashboard
+          </a>
+
+          <a href="calendar.html">
+            <i class="fa-solid fa-calendar"></i>
+            Calendar
+          </a>
+
+          <a href="habits.html">
+            <i class="fa-solid fa-list-check"></i>
+            Habits
+          </a>
+
+          <a href="stats.html">
+            <i class="fa-solid fa-chart-line"></i>
+            Statistics
+          </a>
+
+          <a href="achievements.html">
+            <i class="fa-solid fa-trophy"></i>
+            Achievements
+          </a>
+
+          <a href="settings.html">
+            <i class="fa-solid fa-gear"></i>
+            Settings
+          </a>
+        </nav>
+      </aside>
+
+      <!-- Main -->
+
+      <main class="content">
+        <header class="topbar">
+          <div>
+            <h1>Good Evening 👋</h1>
+
+            <p>Let's continue your journey.</p>
+          </div>
+
+          <button class="profile">👤</button>
+        </header>
+
+        <!-- Stats -->
+
+        <section class="stats">
+          <div class="card">
+            <h3>🔥 Streak</h3>
+
+            <h2>14 Days</h2>
+          </div>
+
+          <div class="card">
+            <h3>⭐ XP</h3>
+
+            <h2>720 XP</h2>
+          </div>
+
+          <div class="card">
+            <h3>🏆 Level</h3>
+
+            <h2>Level 7</h2>
+          </div>
+
+          <div class="card">
+            <h3>Today's Progress</h3>
+
+            <div class="progress">
+              <div class="progress-fill"></div>
+            </div>
+
+            <p>82%</p>
+          </div>
+        </section>
+
+        <!-- Habits -->
+
+        <section class="today">
+          <div class="section-header">
+            <h2>Today's Habits</h2>
+
+            <button id="addHabitBtn">+ Add Habit</button>
+          </div>
+
+          <div class="habit-list">
+            <div class="habit">
+              <input type="checkbox" />
+              🏋️ Gym
+            </div>
+
+            <div class="habit">
+              <input type="checkbox" checked />
+              📚 Study
+            </div>
+
+            <div class="habit">
+              <input type="checkbox" />
+              💧 Drink Water
+            </div>
+
+            <div class="habit">
+              <input type="checkbox" />
+              📖 Read
+            </div>
+          </div>
+        </section>
+
+        <!-- Bottom Grid -->
+
+        <section class="bottom">
+          <div class="daily">
+            <h2>🎯 Daily Quest</h2>
+
+            <p>Complete 3 habits today.</p>
+
+            <strong>Reward: +50 XP</strong>
+          </div>
+
+          <div class="achievement">
+            <h2>🏆 Latest Achievement</h2>
+
+            <p>7 Day Streak</p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="../js/dashboard.js"></script>
+    <!-- Add Habit Modal -->
+
+    <div class="modal" id="habitModal">
+      <div class="modal-box">
+        <h2>Create Habit</h2>
+
+        <input type="text" id="habitInput" placeholder="Habit name" />
+
+        <div class="modal-buttons">
+          <button id="cancelBtn">Cancel</button>
+
+          <button id="saveBtn">Save</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
